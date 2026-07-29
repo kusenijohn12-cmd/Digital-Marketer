@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Shop quality business, student, creator, gaming and Apple laptops from John Kuseni with direct WhatsApp support."
+    />
+    <meta name="theme-color" content="#0c3d35" />
+    <title>Laptop Store | John Kuseni</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <header class="nav shop-nav">
+        <a class="logo" href="index.html"
+          ><span>J</span> JOHN<span class="logo-dot">.</span></a
+        >
+        <nav class="navlinks" id="navLinks">
+          <a href="index.html">Home</a>
+          <a href="index.html#services">Services</a>
+          <a href="index.html#about">About</a>
+          <a href="shop.html">Laptops</a>
+        </nav>
+        <a
+          class="btn nav-cta"
+          href="https://wa.me/2348154723475?text=Hello%20John%2C%20I%20need%20help%20choosing%20a%20laptop."
+          target="_blank"
+          rel="noopener"
+          >◯ Ask John</a
+        >
+        <button class="menu" id="menuButton" aria-label="Toggle menu">☰</button>
+      </header>
+
+      <section class="catalog-hero">
+        <div>
+          <a class="back-link" href="index.html">← Back home</a>
+          <span class="kicker">JOHN’S LAPTOP STORE</span>
+          <h1>Find your next <em>workhorse.</em></h1>
+          <p>
+            Quality options for work, school, creativity, gaming, and everyday
+            use. Every order starts with a direct conversation, so you know
+            exactly what you are getting.
+          </p>
+        </div>
+        <div class="catalog-promises">
+          <span>✓ Carefully sourced options</span>
+          <span>✓ Advice based on your needs</span>
+          <span>✓ Direct WhatsApp support</span>
+        </div>
+      </section>
+
+      <section class="catalog section">
+        <div class="catalog-toolbar">
+          <div class="brand-tabs" id="categoryFilters">
+            <button class="active" data-filter="All">All</button>
+            <button data-filter="Business">Business</button>
+            <button data-filter="Student">Student</button>
+            <button data-filter="Creator">Creator</button>
+            <button data-filter="Gaming">Gaming</button>
+            <button data-filter="2-in-1">2-in-1</button>
+            <button data-filter="Everyday">Everyday</button>
+          </div>
+          <label class="search catalog-search">
+            <span>⌕</span>
+            <input
+              id="productSearch"
+              type="search"
+              placeholder="Search brand, model or spec..."
+            />
+          </label>
+        </div>
+        <p class="catalog-count" id="catalogCount">8 options found</p>
+        <div class="catalog-grid" id="catalogProducts"></div>
+        <div class="empty" id="emptyState" hidden>
+          <h2>No exact match found.</h2>
+          <p>
+            John can still source what you need. Send your preferred brand,
+            specifications, and budget on WhatsApp.
+          </p>
+        </div>
+        <div class="catalog-help">
+          <div>
+            <span class="kicker">NEED A RECOMMENDATION?</span>
+            <h2>Tell John what you need him to do.</h2>
+            <p>
+              Share your budget and main use. You’ll get a practical
+              recommendation without the confusing tech talk.
+            </p>
+          </div>
+          <a
+            class="btn btn-primary"
+            href="https://wa.me/2348154723475?text=Hello%20John%2C%20I%20need%20help%20choosing%20a%20laptop.%20My%20budget%20is%20____%20and%20I%20need%20it%20mainly%20for%20____."
+            target="_blank"
+            rel="noopener"
+            >◯ Get a recommendation</a
+          >
+        </div>
+      </section>
+
+      <footer>
+        <div class="footer-main">
+          <div>
+            <a class="logo light" href="index.html"
+              ><span>J</span> JOHN<span class="logo-dot">.</span></a
+            >
+            <p>Premium tech. Practical strategy.<br />Real growth.</p>
+          </div>
+          <div>
+            <h4>Explore</h4>
+            <a href="index.html">Home</a><a href="shop.html">Shop laptops</a>
+          </div>
+          <div>
+            <h4>Services</h4>
+            <a href="index.html#services">Digital marketing</a>
+            <a href="index.html#about">About John</a>
+          </div>
+          <div>
+            <h4>Need help?</h4>
+            <a
+              href="https://wa.me/2348154723475?text=Hello%20John%2C%20I%20need%20some%20help."
+              target="_blank"
+              rel="noopener"
+              >WhatsApp: +234 815 472 3475</a
+            >
+            <p>Lagos, Nigeria</p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 John Kuseni. All rights reserved.</span>
+          <span>Built for growth.</span>
+        </div>
+      </footer>
+      <a
+        class="whatsapp-float"
+        href="https://wa.me/2348154723475?text=Hello%20John%2C%20I%20need%20help%20choosing%20a%20laptop."
+        target="_blank"
+        rel="noopener"
+        aria-label="Chat on WhatsApp"
+        >◯</a
+      >
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
